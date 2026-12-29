@@ -20,7 +20,7 @@ On Vercel, import the repository and choose the "Other" preset with no build com
 |---|---|
 | `index.html`, `fr/index.html`, `ar/index.html` | The page in English, French and Arabic |
 | `app.js` | Behaviour, shared by the three pages |
-| `data.js` | All text: 13 stops, 28 history cards, photo credits, map outlines |
+| `data.js` | All text: 13 stops, 30 history cards, photo credits, map outlines |
 | `guidelines.html`, `ar/guidelines.html`, `DESIGN.md` | Visual guidelines |
 | `logo.svg`, `icon.svg`, `icon-180.png` | The logo and the site icons |
 | `tools/build-languages.js` | Rebuilds the French and Arabic pages from `index.html` |
@@ -37,7 +37,7 @@ The two guidelines pages are edited by hand; change both.
 
 ## Add a history card
 
-Add a line to `cards` in `data.js`, in date order: `stop` (0 to 12), `when`, `photo` (a name from `img/`, or null), `src`, `url`, `q` and `a`. `when`, `q` and `a` each take three texts: English, French, Arabic.
+Add a line to `cards` in `data.js`, in date order: `stop` (0 to 12), `when`, `photo` (a name from `img/`, or null), `src`, `url`, `q` and `a`. A stop can also take `more`, a list of extra photos shown under its cards. `when`, `q` and `a` each take three texts: English, French, Arabic.
 
 ## Photos
 
