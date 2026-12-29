@@ -5,6 +5,7 @@ The photographs of Mauritania come from Wikimedia Commons. The portrait `img/mou
 | File | Title | Author | Licence |
 |---|---|---|---|
 | `img/hero.webp` | [RIM-3-18](https://commons.wikimedia.org/wiki/File:RIM-3-18.jpg) | Cremedelacreme | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `img/share-en.jpg`, `img/share-fr.jpg`, `img/share-ar.jpg` | Link previews made from RIM-3-18 above, with name and logo added | Cremedelacreme, adapted | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | `img/saddle.webp` | [Tidjikja,rahla1](https://commons.wikimedia.org/wiki/File:Tidjikja,rahla1.jpg) | Bertramz | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | `img/nouakchott.webp` | [Fishermen boat carrying sardines on Nouakchott beach (1623)](https://commons.wikimedia.org/wiki/File:Fishermen_boat_carrying_sardines_on_Nouakchott_beach_(1623).jpg) | Valirian Guillot | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | `img/nouakchott2.webp` | [15-Nouakchott-eH-R0058185](https://commons.wikimedia.org/wiki/File:15-Nouakchott-eH-R0058185.jpg) | Laminesall96 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
