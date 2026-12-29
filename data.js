@@ -67,8 +67,11 @@ ui: {
   mh: ["Thirteen stops around the country","Treize étapes autour du pays","ثلاث عشرة محطة حول البلاد"],
   rh: ["The saddle that named this site","La selle qui a donné son nom au site","الراحلة التي أعطت الموقع اسمه"],
   rl: ["A rahla is the camel saddle, seen here in Tidjikja. In Arabic the word is one letter away from رحلة, \"journey\".","La rahla est la selle de chameau, ici à Tidjikja. En arabe, le mot est à une lettre de رحلة, « voyage ».","الراحلة هي رحل الجمل، وتظهر هنا في تجكجة. ولا يفصلها عن كلمة «رحلة» سوى حرف واحد."],
+  by: ["Made by","Réalisé par","من إنجاز"],
+  me: ["Moussa Mohamed Sid’Ahmed","Moussa Mohamed Sid’Ahmed","موسى محمد سيد أحمد"],
+  alt3: ["Portrait of Moussa Mohamed Sid’Ahmed","Portrait de Moussa Mohamed Sid’Ahmed","صورة موسى محمد سيد أحمد"],
   ch: ["Photographs and sources","Photographies et sources","الصور والمصادر"],
-  cl: ["Every photo comes from Wikimedia Commons and keeps its own licence. Some were cropped. Each history card names its source.","Toutes les photos viennent de Wikimedia Commons et gardent leur licence. Certaines ont été recadrées. Chaque carte cite sa source.","جميع الصور من ويكيميديا كومنز وتحتفظ برخصها، وقد اقتصت حواف بعضها. وتذكر كل بطاقة مصدرها."],
+  cl: ["The photos of Mauritania come from Wikimedia Commons and keep their own licences. Some were cropped. Each history card names its source.","Les photos de la Mauritanie viennent de Wikimedia Commons et gardent leur licence. Certaines ont été recadrées. Chaque carte cite sa source.","صور موريتانيا من ويكيميديا كومنز وتحتفظ برخصها، وقد اقتصت حواف بعضها. وتذكر كل بطاقة مصدرها."],
   gl: ["Visual guidelines","Charte visuelle","الدليل البصري"],
   cs: ["Show all photo credits","Voir tous les crédits","عرض جميع حقوق الصور"]
 },
