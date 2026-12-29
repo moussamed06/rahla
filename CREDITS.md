@@ -1,6 +1,6 @@
 # Photo credits
 
-Every photograph comes from Wikimedia Commons. Files were resized and some were cropped. Images under a ShareAlike licence stay under that licence.
+The photographs of Mauritania come from Wikimedia Commons. The portrait `img/moussa.webp` belongs to Moussa Mohamed Sid’Ahmed and is not openly licensed. Files were resized and some were cropped. Images under a ShareAlike licence stay under that licence.
 
 | File | Title | Author | Licence |
 |---|---|---|---|
