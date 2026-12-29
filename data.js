@@ -2,7 +2,7 @@
 window.RAHLA = {
 stops: [
   {"id":"nouakchott","name":["Nouakchott","Nouakchott","نواكشوط"],"line":["Fishing port and painted boats","Port de pêche et pirogues peintes","ميناء الصيد والقوارب الملونة"],"at":[12.5,71.72]},
-  {"id":"trarza","name":["Trarza","Trarza","الترارزة"],"more":"trarza2","line":["Senegal River, Diawling wetlands and the scholars' town of Boutilimit","Fleuve Sénégal, zones humides du Diawling et Boutilimit, ville de savants","نهر السنغال ومستنقعات جاولينغ وبوتلميت مدينة العلم"],"at":[13.56,83.43]},
+  {"id":"trarza","name":["Trarza","Trarza","الترارزة"],"more":["boutilimit","trarza2"],"line":["Senegal River, Diawling wetlands and the scholars' town of Boutilimit","Fleuve Sénégal, zones humides du Diawling et Boutilimit, ville de savants","نهر السنغال ومستنقعات جاولينغ وبوتلميت مدينة العلم"],"at":[13.56,83.43]},
   {"id":"brakna","name":["Brakna","Brakna","البراكنة"],"line":["Lake Aleg and herding country","Lac d'Aleg et terres d'élevage","بحيرة ألاك ومراعي الماشية"],"at":[27.88,79.48]},
   {"id":"gorgol","name":["Gorgol","Gorgol","كوركول"],"line":["Kaédi and river farming","Kaédi et cultures du fleuve","كيهيدي وزراعة ضفاف النهر"],"at":[31.06,86.12]},
   {"id":"guidimaka","name":["Guidimaka","Guidimakha","كيديماغا"],"line":["The green south","Le Sud verdoyant","الجنوب الأخضر"],"at":[41.06,93.58]},
@@ -34,7 +34,7 @@ cards: [
   {"stop":1,"when":["1825","1825","1825"],"photo":"trarza","src":"Wikipedia: Franco-Trarzan War","url":"https://en.wikipedia.org/wiki/Franco-Trarzan_War_of_1825","q":["How did a marriage plan help start a war?","Comment un projet de mariage a-t-il mené à la guerre ?","كيف أسهم مشروع زواج في إشعال حرب؟"],"a":["Emir Muhammad al-Habib planned to marry Njembot Mbodj, heiress of Waalo across the river. France saw a threat to its hold there and went to war.","L'émir Muhammad al-Habib voulait épouser Njembot Mbodj, héritière du Waalo, sur l'autre rive. La France y a vu une menace et est entrée en guerre.","أراد الأمير محمد الحبيب الزواج من جمبت امبودج، وريثة مملكة والو على الضفة الأخرى. رأت فرنسا في ذلك تهديدا لنفوذها فدخلت الحرب."]},
   {"stop":1,"when":["1830s","Années 1830","ثلاثينيات القرن 19"],"photo":"trarza2","src":"Sidiyya Baba, AODL","url":"https://aodl.org/islamicmodernity/sidiyyababa/essays/178-673-6/","q":["Who made Boutilimit a home of books?","Qui a fait de Boutilimit une ville de livres ?","من جعل بوتلميت دارا للكتب؟"],"a":["Sidiyya al-Kabir, a scholar who had studied near Timbuktu and made Boutilimit his base. In the 1830s he began collecting manuscripts in Morocco. They became the core of his family's great library.","Sidiyya al-Kabir, un savant formé près de Tombouctou, qui fit de Boutilimit sa base. Dans les années 1830, il commença à réunir des manuscrits au Maroc. Ils formèrent le cœur de la grande bibliothèque familiale.","الشيخ سيديا الكبير، وهو عالم درس قرب تمبكتو واتخذ بوتلميت مقرا له. بدأ في ثلاثينيات القرن 19 يجمع المخطوطات في المغرب، فصارت نواة مكتبة أسرته الكبيرة."]},
   {"stop":8,"when":["May 1905","Mai 1905","مايو 1905"],"photo":"tagant3","src":"Wikipedia: Colonial Mauritania","url":"https://en.wikipedia.org/wiki/Colonial_Mauritania","q":["Who was killed at Tidjikja in 1905?","Qui a été tué à Tidjikja en 1905 ?","من قتل في تجكجة سنة 1905؟"],"a":["Xavier Coppolani, who was leading the French conquest. He died before his column could set out for Adrar. This colonial building still stands in ruins there.","Xavier Coppolani, qui dirigeait la conquête française. Il est mort avant le départ de sa colonne pour l'Adrar. Ce bâtiment colonial y est encore, en ruine.","كزافييه كوبولاني، قائد التوسع الفرنسي. قتل قبل أن تنطلق حملته نحو أدرار. وما زالت أطلال هذا المبنى الاستعماري قائمة هناك."]},
-  {"stop":1,"when":["1924","1924","1924"],"photo":"trarza2","src":"BlackPast","url":"https://www.blackpast.org/global-african-history/people-global-african-history/moktar-ould-daddah-1924-2003/","q":["Which president was born in Boutilimit?","Quel président est né à Boutilimit ?","أي رئيس ولد في بوتلميت؟"],"a":["Moktar Ould Daddah, born there on 25 December 1924. He became the first president of independent Mauritania.","Moktar Ould Daddah, né le 25 décembre 1924. Il devint le premier président de la Mauritanie indépendante.","المختار ولد داداه، المولود فيها يوم 25 ديسمبر 1924. وصار أول رئيس لموريتانيا المستقلة."]},
+  {"stop":1,"when":["1924","1924","1924"],"photo":"boutilimit","src":"BlackPast","url":"https://www.blackpast.org/global-african-history/people-global-african-history/moktar-ould-daddah-1924-2003/","q":["Which president was born in Boutilimit?","Quel président est né à Boutilimit ?","أي رئيس ولد في بوتلميت؟"],"a":["Moktar Ould Daddah, born there on 25 December 1924. He became the first president of independent Mauritania.","Moktar Ould Daddah, né le 25 décembre 1924. Il devint le premier président de la Mauritanie indépendante.","المختار ولد داداه، المولود فيها يوم 25 ديسمبر 1924. وصار أول رئيس لموريتانيا المستقلة."]},
   {"stop":4,"when":["1930s","Années 1930","ثلاثينيات القرن 20"],"photo":null,"src":"GRDR atlas","url":"https://grdr.org/documents/ATLAS%20SPAP%20(materiels%20pour%20mise%20en%20page)/12_PDF%20HD/ATLAS%20OK/PDF%20OK/Atlas_074.pdf","q":["How did Guidimaka become linked to Marseille?","Comment le Guidimakha s'est-il lié à Marseille ?","كيف ارتبطت كيديماغا بمرسيليا؟"],"a":["People from the region began settling there in the 1930s, starting a lasting tie with France.","Des habitants de la région s'y sont installés à partir des années 1930, créant un lien durable avec la France.","بدأ أبناء المنطقة يستقرون هناك منذ ثلاثينيات القرن العشرين، فنشأت صلة دائمة بفرنسا."]},
   {"stop":5,"when":["1949","1949","1949"],"photo":"assaba","src":"Wikipedia: Kiffa beads","url":"https://en.wikipedia.org/wiki/Kiffa_beads","q":["What are Kiffa beads made of?","De quoi sont faites les perles de Kiffa ?","مم يصنع خرز كيفه؟"],"a":["Crushed glass, fused over an open fire, often in a sardine tin. Raymond Mauny was the first to describe them, in 1949.","De verre pilé, fondu sur un feu ouvert, souvent dans une boîte de sardines. Raymond Mauny les a décrites le premier, en 1949.","من زجاج مسحوق يصهر على نار مكشوفة، وغالبا في علبة سردين. وكان ريمون موني أول من وصفه سنة 1949."]},
   {"stop":0,"when":["1958","1958","1958"],"photo":"nouakchott","src":"Wikipedia: Nouakchott","url":"https://en.wikipedia.org/wiki/Nouakchott","q":["Why did Mauritania build a new capital?","Pourquoi la Mauritanie a-t-elle bâti une nouvelle capitale ?","لماذا بنت موريتانيا عاصمة جديدة؟"],"a":["It had none. The colony was run from Saint-Louis, in Senegal. Moktar Ould Daddah and his advisers chose this stretch of coast, and building began in 1958.","Elle n'en avait pas : la colonie était administrée depuis Saint-Louis, au Sénégal. Moktar Ould Daddah et ses conseillers ont choisi ce littoral, et le chantier a commencé en 1958.","لم تكن لها عاصمة، إذ كانت المستعمرة تدار من سان لويس في السنغال. اختار المختار ولد داداه ومستشاروه هذا الساحل، وبدأ البناء سنة 1958."]},
@@ -73,7 +73,7 @@ ui: {
   me: ["Moussa Mohamed Sid’Ahmed","Moussa Mohamed Sid’Ahmed","موسى محمد سيد أحمد"],
   alt3: ["Portrait of Moussa Mohamed Sid’Ahmed","Portrait de Moussa Mohamed Sid’Ahmed","صورة موسى محمد سيد أحمد"],
   ch: ["Photographs and sources","Photographies et sources","الصور والمصادر"],
-  cl: ["The photos of Mauritania come from Wikimedia Commons and keep their own licences. Some were cropped. Each history card names its source.","Les photos de la Mauritanie viennent de Wikimedia Commons et gardent leur licence. Certaines ont été recadrées. Chaque carte cite sa source.","صور موريتانيا من ويكيميديا كومنز وتحتفظ برخصها، وقد اقتصت حواف بعضها. وتذكر كل بطاقة مصدرها."],
+  cl: ["Most photos of Mauritania come from Wikimedia Commons and keep their own licences. Some were cropped. Each history card names its source.","La plupart des photos de la Mauritanie viennent de Wikimedia Commons et gardent leur licence. Certaines ont été recadrées. Chaque carte cite sa source.","معظم صور موريتانيا من ويكيميديا كومنز وتحتفظ برخصها، وقد اقتصت حواف بعضها. وتذكر كل بطاقة مصدرها."],
   gl: ["Visual guidelines","Charte visuelle","الدليل البصري"],
   cs: ["Show all photo credits","Voir tous les crédits","عرض جميع حقوق الصور"]
 },
@@ -137,6 +137,20 @@ credits: {
    "Crossing the Senegal River at Rosso",
    "Traversée du fleuve Sénégal à Rosso",
    "عبور نهر السنغال عند روصو"
+  ]
+ },
+ "boutilimit": {
+  "t": "Boutilimit after rain",
+  "by": "Moussa Mohamed Sid’Ahmed",
+  "lic": "",
+  "licu": "",
+  "page": "",
+  "w": 1206,
+  "h": 807,
+  "alt": [
+   "A street in Boutilimit after rain",
+   "Une rue de Boutilimit après la pluie",
+   "شارع في بوتلميت بعد المطر"
   ]
  },
  "trarza2": {

@@ -37,7 +37,7 @@ The two guidelines pages are edited by hand; change both.
 
 ## Add a history card
 
-Add a line to `cards` in `data.js`, in date order: `stop` (0 to 12), `when`, `photo` (a name from `img/`, or null), `src`, `url`, `q` and `a`. A stop can also take `more`, the name of a second photo shown under its cards. `when`, `q` and `a` each take three texts: English, French, Arabic.
+Add a line to `cards` in `data.js`, in date order: `stop` (0 to 12), `when`, `photo` (a name from `img/`, or null), `src`, `url`, `q` and `a`. A stop can also take `more`, a list of extra photos shown under its cards. `when`, `q` and `a` each take three texts: English, French, Arabic.
 
 ## Photos
 

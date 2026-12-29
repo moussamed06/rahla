@@ -2,12 +2,12 @@
 {
 const { stops, cards, credits, regions, ui: UI } = window.RAHLA, $ = q => document.querySelector(q), $$ = q => [...document.querySelectorAll(q)];
 const LG = ['en', 'fr', 'ar']; let now = 0; const page = document.documentElement, lang = Math.max(0, LG.indexOf(page.lang)), root = page.dataset.root || ''; const seen = new Set(), calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`), t = k => UI[k][lang], by = k => `${credits[k].by}, ${credits[k].lic}`;
+const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`), t = k => UI[k][lang], by = k => [credits[k].by, credits[k].lic].filter(Boolean).join(', ');
 
 /* a flash card; big ones carry the photograph */
 const card = (i, big) => { const c = cards[i], im = big && c.photo ? `<span class="im"><img src="${root}img/${c.photo}${innerWidth > 760 ? '' : '-s'}.webp" alt=""></span>` : '', no = im ? '' : ' no', at = `${esc(c.when[lang])}${lang === 2 ? '،' : ','} ${esc(stops[c.stop].name[lang])}`;
   return `<button class="fc" data-i="${i}" aria-live="polite"><span class="f${no}">${im}<span class="tx"><span class="w">${at}</span><span class="q">${esc(c.q[lang])}</span><span class="h">${t('show')}</span></span></span><span class="f${no}" hidden>${im}<span class="tx"><span class="w">${at}</span><span class="a">${esc(c.a[lang])}</span><span class="h">${t('back')}</span></span></span></button>`; };
-const link = (u, s) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(s)}</a>`;
+const link = (u, s) => !u ? esc(s) : `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(s)}</a>`;
 const source = c => `${t('src')}: ${link(c.url, c.src)}`;
 document.addEventListener('click', e => { const b = e.target.closest('.fc'); if (!b) return; const swap = () => { b.querySelectorAll('.f').forEach(f => f.hidden = !f.hidden); b.classList.remove('turn'); }; if (calm) swap(); else { b.classList.add('turn'); setTimeout(swap, 165); } seen.add(+b.dataset.i); marks(); });
 
@@ -26,10 +26,10 @@ function draw() {
   line.querySelector('ol').innerHTML = cards.map((c, i) => `<li><button data-i="${i}"><i></i>${esc(c.when[lang])}</button></li>`).join('');
   $$('#mp a').forEach((a, i) => a.setAttribute('aria-label', stops[i].name[lang])); $('#ls').innerHTML = stops.map((s, i) => `<li><a href="#${s.id}"><b>${i + 1}</b><span>${esc(s.name[lang])}</span></a></li>`).join('');
   const o = lang === 2 ? 0 : 2;
-  $('#stops').innerHTML = stops.map((s, i) => `<section class="st" id="${s.id}"><figure><img src="${root}img/${s.id}.webp" srcset="${root}img/${s.id}-s.webp 640w, ${root}img/${s.id}.webp 1500w" sizes="100vw" width="${credits[s.id].w}" height="${credits[s.id].h}" loading="lazy" alt="${esc(s.name[lang])}: ${esc(credits[s.id].alt[lang])}"><figcaption>${esc(credits[s.id].alt[lang])}. ${t('photo')}: ${link(credits[s.id].page, by(s.id))}</figcaption></figure><div style="padding-inline:var(--g)"><div class="in"><div class="hd"><h2>${esc(s.name[lang])}</h2><span class="o" lang="${LG[o]}">${esc(s.name[o])}</span></div><p class="ln">${esc(s.line[lang])}</p><div class="cd">${cards.map((c, j) => c.stop === i ? `<div>${card(j)}<p class="src">${source(c)}</p></div>` : '').join('')}</div>${s.more ? `<figure class="mo"><img src="${root}img/${s.more}.webp" srcset="${root}img/${s.more}-s.webp 640w, ${root}img/${s.more}.webp 1280w" sizes="(min-width:1240px) 1200px, 92vw" width="${credits[s.more].w}" height="${credits[s.more].h}" loading="lazy" alt="${esc(credits[s.more].alt[lang])}"><figcaption>${esc(credits[s.more].alt[lang])}. ${t('photo')}: ${link(credits[s.more].page, by(s.more))}</figcaption></figure>` : ''}</div></div></section>`).join('');
+  $('#stops').innerHTML = stops.map((s, i) => `<section class="st" id="${s.id}"><figure><img src="${root}img/${s.id}.webp" srcset="${root}img/${s.id}-s.webp 640w, ${root}img/${s.id}.webp 1500w" sizes="100vw" width="${credits[s.id].w}" height="${credits[s.id].h}" loading="lazy" alt="${esc(s.name[lang])}: ${esc(credits[s.id].alt[lang])}"><figcaption>${esc(credits[s.id].alt[lang])}. ${t('photo')}: ${link(credits[s.id].page, by(s.id))}</figcaption></figure><div style="padding-inline:var(--g)"><div class="in"><div class="hd"><h2>${esc(s.name[lang])}</h2><span class="o" lang="${LG[o]}">${esc(s.name[o])}</span></div><p class="ln">${esc(s.line[lang])}</p><div class="cd">${cards.map((c, j) => c.stop === i ? `<div>${card(j)}<p class="src">${source(c)}</p></div>` : '').join('')}</div>${s.more ? `<div class="mo">${s.more.map(k => `<figure><img src="${root}img/${k}.webp" srcset="${root}img/${k}-s.webp 640w, ${root}img/${k}.webp ${credits[k].w}w" sizes="(min-width:700px) 46vw, 92vw" width="${credits[k].w}" height="${credits[k].h}" loading="lazy" alt="${esc(credits[k].alt[lang])}"><figcaption>${esc(credits[k].alt[lang])}. ${t('photo')}: ${link(credits[k].page, by(k))}</figcaption></figure>`).join('')}</div>` : ''}</div></div></section>`).join('');
   open(now, false);
 }
-$('#cu').innerHTML = Object.values(credits).map(c => `<li>${link(c.page, c.t)}, ${esc(c.by)}, ${c.licu ? link(c.licu, c.lic) : esc(c.lic)}</li>`).join('');
+$('#cu').innerHTML = Object.values(credits).map(c => `<li>${link(c.page, c.t)}, ${esc(c.by)}${c.lic ? ', ' + link(c.licu, c.lic) : ''}</li>`).join('');
 // keep your place when changing language
 $$('.lang a').forEach(l => l.onclick = () => { if (location.hash) l.hash = location.hash; });
 draw(); if (location.hash.length > 1) document.getElementById(location.hash.slice(1))?.scrollIntoView();
