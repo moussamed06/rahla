@@ -6,7 +6,7 @@ A rahla is a camel saddle. The word is one letter away from رحلة, "journey".
 
 ## Run it
 
-No build step. Open `index.html`, or serve the folder:
+Open `index.html`, or serve the folder:
 
     python3 -m http.server
 
@@ -16,11 +16,22 @@ On Vercel, import the repository and choose the "Other" preset with no build com
 
 | File | What it holds |
 |---|---|
-| `index.html`, `app.js` | The page and its behaviour |
+| `index.html`, `fr/index.html`, `ar/index.html` | The page in English, French and Arabic |
+| `app.js` | Behaviour, shared by the three pages |
 | `data.js` | All text: 13 stops, 28 history cards, photo credits, map outlines |
-| `guidelines.html`, `DESIGN.md` | Visual guidelines |
+| `guidelines.html`, `ar/guidelines.html`, `DESIGN.md` | Visual guidelines |
+| `logo.svg`, `icon.svg`, `icon-180.png` | The logo and the site icons |
+| `tools/build-languages.js` | Rebuilds the French and Arabic pages from `index.html` |
 | `img/` | Photographs, plus smaller `-s` versions for phones |
 | `CREDITS.md` | Photo authors and licences, and history sources |
+
+## Change the words
+
+All text is in `data.js` as English, French, Arabic. After changing `index.html`, or the `ui` texts in `data.js`, run:
+
+    node tools/build-languages.js
+
+The two guidelines pages are edited by hand; change both.
 
 ## Add a history card
 

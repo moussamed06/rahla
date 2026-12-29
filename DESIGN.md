@@ -2,6 +2,9 @@
 
 Direction: real photographs, flat shapes, history as flash cards. No 3D and no generated images.
 
+## Logo
+A solid camel with a round node on its back and an arched door under its body. One flat colour, never outlined, tilted or mirrored, 16 px minimum. Files: `logo.svg`, `icon.svg`.
+
 ## Colour
 | Token | Value | Role |
 |---|---|---|

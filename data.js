@@ -46,6 +46,32 @@ cards: [
   {"stop":3,"when":["1995","1995","1995"],"photo":"gorgol","src":"Archnet","url":"https://archnet.org/sites/243","q":["Which hospital won an international architecture prize?","Quel hôpital a reçu un prix international d'architecture ?","أي مستشفى نال جائزة معمارية دولية؟"],"a":["Kaédi's. Its domes of hand-fired local brick were designed to stay naturally cool. It received the Aga Khan Award in 1995.","Celui de Kaédi. Ses coupoles en brique locale cuite à la main ont été conçues pour rester fraîches naturellement. Il a reçu le prix Aga Khan en 1995.","مستشفى كيهيدي. صممت قبابه من الآجر المحلي المشوي يدويا لتبقى باردة طبيعيا، ونال جائزة الآغا خان سنة 1995."]},
   {"stop":9,"when":["Today","Aujourd'hui","اليوم"],"photo":"adrar2","src":"Al Jazeera","url":"https://www.aljazeera.com/features/2026/4/27/the-man-guarding-mauritanias-rare-islamic-texts","q":["What do some Chinguetti families still guard?","Que gardent encore certaines familles de Chinguetti ?","ماذا تحفظ بعض أسر شنقيط حتى اليوم؟"],"a":["Libraries of manuscripts handed down from one generation to the next. One family looks after about 1,400 of them.","Des bibliothèques de manuscrits transmises de génération en génération. Une seule famille en garde environ 1 400.","مكتبات مخطوطات تتوارثها جيلا بعد جيل. وتحفظ أسرة واحدة نحو 1400 مخطوط."]}
 ],
+// buttons, headings and page titles
+ui: {
+  title: ["Rahla","Rahla","راحلة"],
+  desc: ["A journey around Mauritania in photographs, with its history in flash cards.","Un voyage autour de la Mauritanie en photographies, avec son histoire en cartes à retourner.","رحلة حول موريتانيا بالصور، وتاريخها في بطاقات تعليمية."],
+  alt: ["A camel caravan crossing orange dunes near Chinguetti","Une caravane de chameaux dans les dunes orange près de Chinguetti","قافلة جمال تعبر كثبانا برتقالية قرب شنقيط"],
+  alt2: ["A camel in Tidjikja wearing a rahla, the traditional wooden saddle","Un chameau à Tidjikja portant une rahla, la selle traditionnelle en bois","جمل في تجكجة عليه راحلة، وهي الرحل الخشبي التقليدي"],
+  nh: ["History","Histoire","التاريخ"],
+  nm: ["Map","Carte","الخريطة"],
+  tag: ["A journey around Mauritania, region by region","Un voyage autour de la Mauritanie, région par région","رحلة حول موريتانيا، ولاية بعد ولاية"],
+  go: ["Start with the history","Commencer par l'histoire","ابدأ بالتاريخ"],
+  hh: ["History, one node at a time","L'histoire, étape par étape","التاريخ، محطة بعد محطة"],
+  hl: ["Pick a date, read the question, then turn the card for the answer.","Choisissez une date, lisez la question, puis retournez la carte.","اختر تاريخا، واقرأ السؤال، ثم اقلب البطاقة لترى الجواب."],
+  pv: ["Earlier","Avant","الأقدم"],
+  nx: ["Later","Après","الأحدث"],
+  show: ["Turn for the answer","Voir la réponse","اقلب لترى الجواب"],
+  back: ["Back to the question","Revoir la question","العودة إلى السؤال"],
+  src: ["Source","Source","المصدر"],
+  photo: ["Photo","Photo","الصورة"],
+  mh: ["Thirteen stops around the country","Treize étapes autour du pays","ثلاث عشرة محطة حول البلاد"],
+  rh: ["The saddle that named this site","La selle qui a donné son nom au site","الراحلة التي أعطت الموقع اسمه"],
+  rl: ["A rahla is the camel saddle, seen here in Tidjikja. In Arabic the word is one letter away from رحلة, \"journey\".","La rahla est la selle de chameau, ici à Tidjikja. En arabe, le mot est à une lettre de رحلة, « voyage ».","الراحلة هي رحل الجمل، وتظهر هنا في تجكجة. ولا يفصلها عن كلمة «رحلة» سوى حرف واحد."],
+  ch: ["Photographs and sources","Photographies et sources","الصور والمصادر"],
+  cl: ["Every photo comes from Wikimedia Commons and keeps its own licence. Some were cropped. Each history card names its source.","Toutes les photos viennent de Wikimedia Commons et gardent leur licence. Certaines ont été recadrées. Chaque carte cite sa source.","جميع الصور من ويكيميديا كومنز وتحتفظ برخصها، وقد اقتصت حواف بعضها. وتذكر كل بطاقة مصدرها."],
+  gl: ["Visual guidelines","Charte visuelle","الدليل البصري"],
+  cs: ["Show all photo credits","Voir tous les crédits","عرض جميع حقوق الصور"]
+},
 // photographs: author, licence and page on Wikimedia Commons
 credits: {
  "hero": {
